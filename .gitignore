@@ -1,0 +1,11 @@
+build/
+_Inline/
+artifacts/
+vendor/
+sway-fix-wt/
+sway-fix-build/
+sway-fix-install/
+bin/sway-xtest-shim
+**/__pycache__/
+*.pyc
+*.o
