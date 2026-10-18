@@ -1,0 +1,1708 @@
+{
+  "tests_dir": "vendor/i3/testcases/t",
+  "total": 285,
+  "counts": {
+    "tier1": 53,
+    "tier2": 196,
+    "tier3": 36
+  },
+  "tier1": [
+    {
+      "test": "002-i3-sync.t",
+      "reasons": []
+    },
+    {
+      "test": "115-ipc-workspaces.t",
+      "reasons": []
+    },
+    {
+      "test": "116-nestedcons.t",
+      "reasons": []
+    },
+    {
+      "test": "117-workspace.t",
+      "reasons": []
+    },
+    {
+      "test": "118-openkill.t",
+      "reasons": []
+    },
+    {
+      "test": "120-multiple-cmds.t",
+      "reasons": []
+    },
+    {
+      "test": "121-next-prev.t",
+      "reasons": []
+    },
+    {
+      "test": "122-split.t",
+      "reasons": []
+    },
+    {
+      "test": "126-regress-close.t",
+      "reasons": []
+    },
+    {
+      "test": "127-regress-floating-parent.t",
+      "reasons": []
+    },
+    {
+      "test": "128-open-order.t",
+      "reasons": []
+    },
+    {
+      "test": "130-close-empty-split.t",
+      "reasons": []
+    },
+    {
+      "test": "131-stacking-order.t",
+      "reasons": []
+    },
+    {
+      "test": "134-invalid-command.t",
+      "reasons": []
+    },
+    {
+      "test": "142-regress-move-floating.t",
+      "reasons": []
+    },
+    {
+      "test": "151-regress-float-size.t",
+      "reasons": []
+    },
+    {
+      "test": "152-regress-level-up.t",
+      "reasons": []
+    },
+    {
+      "test": "159-socketpaths.t",
+      "reasons": []
+    },
+    {
+      "test": "169-border-toggle.t",
+      "reasons": []
+    },
+    {
+      "test": "172-start-on-named-ws.t",
+      "reasons": []
+    },
+    {
+      "test": "173-get-marks.t",
+      "reasons": []
+    },
+    {
+      "test": "177-bar-config.t",
+      "reasons": []
+    },
+    {
+      "test": "178-regress-workspace-open.t",
+      "reasons": []
+    },
+    {
+      "test": "179-regress-multiple-ws.t",
+      "reasons": []
+    },
+    {
+      "test": "180-fd-leaks.t",
+      "reasons": []
+    },
+    {
+      "test": "193-ipc-version.t",
+      "reasons": []
+    },
+    {
+      "test": "196-randr-output-names.t",
+      "reasons": []
+    },
+    {
+      "test": "199-ipc-mode-event.t",
+      "reasons": []
+    },
+    {
+      "test": "226-internal-workspaces.t",
+      "reasons": []
+    },
+    {
+      "test": "235-check-config-no-x.t",
+      "reasons": []
+    },
+    {
+      "test": "238-ipc-binding-event.t",
+      "reasons": []
+    },
+    {
+      "test": "262-config-validation.t",
+      "reasons": []
+    },
+    {
+      "test": "263-config-reload-reverts-bind-mode.t",
+      "reasons": []
+    },
+    {
+      "test": "268-ipc-config.t",
+      "reasons": []
+    },
+    {
+      "test": "270-config-no-newline-end.t",
+      "reasons": []
+    },
+    {
+      "test": "273-regress-focus-toggle.t",
+      "reasons": []
+    },
+    {
+      "test": "281-regress-reload-bindsym.t",
+      "reasons": []
+    },
+    {
+      "test": "292-regress-layout-toggle.t",
+      "reasons": []
+    },
+    {
+      "test": "302-tree.t",
+      "reasons": []
+    },
+    {
+      "test": "306-move-to-parent.t",
+      "reasons": []
+    },
+    {
+      "test": "309-crash-move-parent.t",
+      "reasons": []
+    },
+    {
+      "test": "311-get-binding-modes.t",
+      "reasons": []
+    },
+    {
+      "test": "312-regress-layout-default.t",
+      "reasons": []
+    },
+    {
+      "test": "317-bar-config-font-fallback.t",
+      "reasons": []
+    },
+    {
+      "test": "317-bar-config-font-order.t",
+      "reasons": []
+    },
+    {
+      "test": "317-bar-output-trailing-space.t",
+      "reasons": []
+    },
+    {
+      "test": "318-i3-dmenu-desktop.t",
+      "reasons": []
+    },
+    {
+      "test": "322-match-error-crash.t",
+      "reasons": []
+    },
+    {
+      "test": "540-sigterm-cleanup.t",
+      "reasons": []
+    },
+    {
+      "test": "546-empty-bindcommand.t",
+      "reasons": []
+    },
+    {
+      "test": "547-explicit-mode-default.t",
+      "reasons": []
+    },
+    {
+      "test": "547-nested-variables.t",
+      "reasons": []
+    },
+    {
+      "test": "554-commands-crash-for-window.t",
+      "reasons": []
+    }
+  ],
+  "tier2": [
+    {
+      "test": "000-load-deps.t",
+      "reasons": [
+        "X11::XCB"
+      ]
+    },
+    {
+      "test": "001-tile.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "003-ipc.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "005-floating.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "100-fullscreen.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "101-focus.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "104-focus-stack.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "111-goto.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "112-floating-resize.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "113-urgent.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "114-client-leader.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "119-match.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "124-move.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "129-focus-after-close.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "132-move-workspace.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "133-size-hints.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "135-floating-focus.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "136-floating-ws-empty.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "137-floating-unmap.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "138-floating-attach.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "139-ws-numbers.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "140-focus-lost.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "141-resize.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "144-regress-floating-resize.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "145-flattening.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "146-floating-reinsert.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "147-regress-floatingmove.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "148-regress-floatingmovews.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "153-floating-originalsize.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "154-regress-multiple-dock.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "155-floating-split-size.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "156-fullscreen-focus.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "158-wm_take_focus.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "162-regress-dock-urgent.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "163-wm-state.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "164-kill-win-vs-client.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "165-for_window.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "167-workspace_layout.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "170-force_focus_wrapping.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "174-border-config.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "175-startup-notification.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "181-regress-float-border.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "182-regress-focus-dock.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "183-config-variables.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "184-regress-float-split-resize.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "186-regress-assign-focus-parent.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "189-floating-constraints.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "190-scratchpad-diff-ws.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "191-resize-levels.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "192-layout.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "194-regress-floating-size.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "195-net-active-window.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "197-regression-move-vanish.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "198-regression-scratchpad-crash.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "200-urgency-timer.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "202-scratchpad-criteria.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "203-regress-assign-and-move.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "204-regress-scratchpad-move.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "205-ipc-windows.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "206-fullscreen-scratchpad.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "208-regress-floating-criteria.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "209-ewmh-net-workarea.t",
+      "reasons": [
+        "fake-",
+        "X11::XCB"
+      ]
+    },
+    {
+      "test": "210-mark-unmark.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "211-regress-urgency-assign.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "212-assign-urgency.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "218-regress-floating-split.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "219-ipc-window-focus.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "220-ipc-window-title.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "221-floating-type-hints.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "222-regress-dock-resize.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "224-regress-resize-branch.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "225-ipc-window-fullscreen.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "227-ipc-workspace-empty.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "228-border-widths.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "231-ipc-floating-event.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "232-cmd-move-criteria.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "233-regress-manage-focus-unmapped.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "234-ewmh-desktop-names.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "236-floating-focus-raise.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "237-regress-assign-focus.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "239-net-close-window-request.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "240-focus-on-window-activation.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "241-consistent-center.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "242-no-focus.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "243-move-to-mark.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "244-new-workspace-floating-enable-center.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "245-move-position-mouse.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "246-window-decoration-focus.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "247-config-line-continuation.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "248-regress-urgency-clear.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "251-command-criteria-focused.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "252-floating-size.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "253-multiple-net-wm-state-atoms.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "254-move-to-output-with-criteria.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "255-multiple-marks.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "256-no-auto-back-and-forth.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "257-keypress-group1-fallback.t",
+      "reasons": [
+        "xtest_"
+      ]
+    },
+    {
+      "test": "258-keypress-release.t",
+      "reasons": [
+        "xtest_"
+      ]
+    },
+    {
+      "test": "259-net-wm-user-time.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "260-invalid-criteria.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "261-match-con_id-con_mark-combinations.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "264-dock-criteria.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "265-ipc-mark.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "266-net-moveresize-window.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "269-focus-stack-above.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "271-for_window_tilingfloating.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "272-regress-focus-assign.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "274-move-branch-position.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "275-ipc-window-close.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "276-ipc-window-move.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "277-ipc-window-urgent.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "279-regress-default-floating-border.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "280-wm-class-change-handler.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "282-tabbed-floating-disable-crash.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "283-net-wm-state-hidden.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "284-ewmh-visible-name.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "285-sticky.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "286-root-window-mouse-binding.t",
+      "reasons": [
+        "xtest_"
+      ]
+    },
+    {
+      "test": "287-edge-borders.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "288-i3-floating-window-atom.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "290-keypress-numlock.t",
+      "reasons": [
+        "xtest_",
+        "open_window"
+      ]
+    },
+    {
+      "test": "291-swap.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "293-focus-follows-mouse.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "293-sticky-output-crash.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "294-focus-order.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "295-net-wm-state-focused.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "296-regress-focus-behind-fullscreen-floating.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "297-assign-workspace-to-output.t",
+      "reasons": [
+        "fake-"
+      ]
+    },
+    {
+      "test": "297-scroll-tabbed.t",
+      "reasons": [
+        "xtest_",
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "298-ipc-misbehaving-connection.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "299-regress-scratchpad-focus.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "301-shape.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "303-regress-move-floating.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "304-ipc-workspace-init.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "307-focus-next-prev.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "308-focus_wrapping.t",
+      "reasons": [
+        "fake-"
+      ]
+    },
+    {
+      "test": "310-client-message-sticky.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "313-include.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "314-window-icon-padding.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "315-all-criterion.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "315-long-commands.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "316-drag-container.t",
+      "reasons": [
+        "xtest_",
+        "fake-",
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "316-transient-for-loop.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "319-gaps.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "320-mouse-bindings.t",
+      "reasons": [
+        "xtest_",
+        "open_window"
+      ]
+    },
+    {
+      "test": "321-crash-criteria-scratchpad.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "323-net-frame-extents.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "324-for-window-reload-crash.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "500-multi-monitor.t",
+      "reasons": [
+        "fake-"
+      ]
+    },
+    {
+      "test": "501-scratchpad.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "502-focus-output.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "503-workspace.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "504-move-workspace-to-output.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "505-scratchpad-resolution.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "506-focus-right.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "507-workspace-move-crash.t",
+      "reasons": [
+        "fake-"
+      ]
+    },
+    {
+      "test": "509-workspace_layout.t",
+      "reasons": [
+        "fake-"
+      ]
+    },
+    {
+      "test": "510-focus-across-outputs.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "511-scratchpad-configure-request.t",
+      "reasons": [
+        "fake-",
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "512-move-wraps.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "513-move-workspace.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "514-ipc-workspace-multi-monitor.t",
+      "reasons": [
+        "fake-"
+      ]
+    },
+    {
+      "test": "515-create-workspace.t",
+      "reasons": [
+        "fake-"
+      ]
+    },
+    {
+      "test": "516-move.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "517-regress-move-direction-ipc.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "518-interpret-workspace-numbers.t",
+      "reasons": [
+        "fake-"
+      ]
+    },
+    {
+      "test": "519-mouse-warping.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "520-regress-focus-direction-floating.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "521-ewmh-desktop-viewport.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "522-rename-assigned-workspace.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "523-move-position-center.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "524-move.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "526-reconfigure-dock.t",
+      "reasons": [
+        "fake-",
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "527-focus-fallback.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "528-workspace-next-prev-reversed.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "529-net-wm-desktop.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "530-bug-2229.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "531-fullscreen-on-given-output.t",
+      "reasons": [
+        "fake-",
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "532-xresources.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "534-dont-warp.t",
+      "reasons": [
+        "fake-",
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "535-workspace-next-prev.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "536-net-wm-desktop_mm.t",
+      "reasons": [
+        "fake-",
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "537-move-single-to-output.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "538-i3bar-primary-output.t",
+      "reasons": [
+        "fake-"
+      ]
+    },
+    {
+      "test": "539-disable_focus_wrapping.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "541-resize-set-tiling.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "543-move-workspace-to-multiple-outputs.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "544-focus-multiple-outputs.t",
+      "reasons": [
+        "fake-"
+      ]
+    },
+    {
+      "test": "545-i3-registration.t",
+      "reasons": [
+        "X11::XCB"
+      ]
+    },
+    {
+      "test": "549-focus-wrapping-gaps.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    },
+    {
+      "test": "550-focus-workspace.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "550-split-redundant-containers.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "551-net-wm-state-maximized.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "552-net-wm-state-multiple-changes.t",
+      "reasons": [
+        "X11::XCB",
+        "open_window"
+      ]
+    },
+    {
+      "test": "553-popup_during_fullscreen.t",
+      "reasons": [
+        "open_window"
+      ]
+    },
+    {
+      "test": "556-workspace-keeps-focus-after-move.t",
+      "reasons": [
+        "fake-",
+        "open_window"
+      ]
+    }
+  ],
+  "tier3": [
+    {
+      "test": "004-unmanaged.t",
+      "reasons": [
+        "override_redirect"
+      ]
+    },
+    {
+      "test": "102-dock.t",
+      "reasons": [
+        "_NET_WM_STRUT"
+      ]
+    },
+    {
+      "test": "143-regress-floating-restart.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "150-regress-dock-restart.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "161-regress-borders-restart.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "166-assign.t",
+      "reasons": [
+        "i3-nagbar"
+      ]
+    },
+    {
+      "test": "168-regress-fullscreen-restart.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "171-config-migrate.t",
+      "reasons": [
+        "i3bar"
+      ]
+    },
+    {
+      "test": "176-workspace-baf.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "185-scratchpad.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "187-commands-parser.t",
+      "reasons": [
+        "append_layout",
+        "shm_log"
+      ]
+    },
+    {
+      "test": "188-regress-focus-restart.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "201-config-parser.t",
+      "reasons": [
+        "force_xinerama"
+      ]
+    },
+    {
+      "test": "207-shmlog.t",
+      "reasons": [
+        "shm_log"
+      ]
+    },
+    {
+      "test": "213-layout-restore-simple.t",
+      "reasons": [
+        "append_layout"
+      ]
+    },
+    {
+      "test": "214-layout-restore-criteria.t",
+      "reasons": [
+        "append_layout"
+      ]
+    },
+    {
+      "test": "215-layout-restore-crash.t",
+      "reasons": [
+        "append_layout"
+      ]
+    },
+    {
+      "test": "216-layout-restore-split-swallows.t",
+      "reasons": [
+        "append_layout"
+      ]
+    },
+    {
+      "test": "217-NET_CURRENT_DESKTOP.t",
+      "reasons": [
+        "_NET_CURRENT_DESKTOP"
+      ]
+    },
+    {
+      "test": "223-net-client-list.t",
+      "reasons": [
+        "_NET_CLIENT_LIST"
+      ]
+    },
+    {
+      "test": "229-cleanup-tmpdir.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "230-floating-fullscreen-restart.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "249-layout-restore-floating.t",
+      "reasons": [
+        "append_layout"
+      ]
+    },
+    {
+      "test": "250-layout-restore-multiple-criteria.t",
+      "reasons": [
+        "append_layout"
+      ]
+    },
+    {
+      "test": "267-regress-mark-restart.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "278-layout-restore-output.t",
+      "reasons": [
+        "append_layout"
+      ]
+    },
+    {
+      "test": "289-ipc-shutdown-event.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "294-update-ewmh-atoms.t",
+      "reasons": [
+        "_NET_CURRENT_DESKTOP"
+      ]
+    },
+    {
+      "test": "300-restart-non-utf8.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "305-restart-reply.t",
+      "reasons": [
+        "cmd_restart"
+      ]
+    },
+    {
+      "test": "325-layout-percent-and-marks.t",
+      "reasons": [
+        "append_layout"
+      ]
+    },
+    {
+      "test": "525-i3bar-mouse-bindings.t",
+      "reasons": [
+        "i3bar"
+      ]
+    },
+    {
+      "test": "533-randr15.t",
+      "reasons": [
+        "inject_randr15"
+      ]
+    },
+    {
+      "test": "542-layout-restore-remanage.t",
+      "reasons": [
+        "append_layout"
+      ]
+    },
+    {
+      "test": "548-motif-hints.t",
+      "reasons": [
+        "append_layout"
+      ]
+    },
+    {
+      "test": "555-i3bar-workspace-output-assignment.t",
+      "reasons": [
+        "i3bar"
+      ]
+    }
+  ]
+}
