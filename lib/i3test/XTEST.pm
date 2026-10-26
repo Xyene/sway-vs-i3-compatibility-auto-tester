@@ -14,6 +14,7 @@ use Test::More ();
 use AnyEvent::I3;
 use X11::XCB qw(:all);
 use X11::XCB::Connection;
+require SwayRig::Recorder;
 
 use Exporter ();
 our @EXPORT = qw(
@@ -241,6 +242,12 @@ sub xtest_sync_with {
         return 0;
     };
 }
+
+register_input_hooks(
+    on_key      => \&SwayRig::Recorder::record_key,
+    on_button   => \&SwayRig::Recorder::record_button,
+    on_shutdown => \&SwayRig::Recorder::reset_held_mods,
+);
 
 sub import {
     my ($class, %args) = @_;

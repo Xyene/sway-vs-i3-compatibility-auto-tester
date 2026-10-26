@@ -22,12 +22,19 @@ require SwayRig::Config;
 require SwayRig::IPC;
 require SwayRig::X11;
 require SwayRig::Process;
+require SwayRig::Recorder;
 
 my $tester = Test::Builder->new();
 my $sway_autostart = 0;
 
 SwayRig::IPC::install_hooks($tester);
+SwayRig::IPC::register_cmd_hook(\&SwayRig::Recorder::record_ipc_cmd);
 SwayRig::X11::install_hooks();
+SwayRig::Process::register_lifecycle_hooks(
+    before_launch => \&SwayRig::Recorder::stop_wf_recorder,
+    after_launch  => \&SwayRig::Recorder::start_wf_recorder,
+    before_stop   => \&SwayRig::Recorder::stop_wf_recorder,
+);
 SwayRig::Process::install_hooks($tester);
 
 END {
@@ -38,6 +45,7 @@ END {
     local $?;
 
     SwayRig::Process::stop_shim();
+    SwayRig::Recorder::stop_wf_recorder();
 
     if (defined($pid)) {
         i3test::exit_gracefully($pid);
