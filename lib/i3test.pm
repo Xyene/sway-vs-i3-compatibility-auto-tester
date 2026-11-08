@@ -15,9 +15,13 @@ BEGIN {
     }
     my $self_lib = dirname(__FILE__);
     unshift @INC, $self_lib unless grep { $_ eq $self_lib } @INC;
+    my $common_lib = "$self_lib/../lib-common";
+    push @INC, $common_lib if -d $common_lib && !grep { $_ eq $common_lib } @INC;
+    push @INC, q(/rig/lib-common) unless grep { $_ eq q(/rig/lib-common) } @INC;
     require "$I3_LIB/i3test.pm";
 }
 
+require LockstepRecorder;
 require SwayRig::Config;
 require SwayRig::IPC;
 require SwayRig::X11;
@@ -27,13 +31,30 @@ require SwayRig::Recorder;
 my $tester = Test::Builder->new();
 my $sway_autostart = 0;
 
+SwayRig::Recorder::set_ipc_skip_predicate(\&LockstepRecorder::enabled);
+
 SwayRig::IPC::install_hooks($tester);
 SwayRig::IPC::register_cmd_hook(\&SwayRig::Recorder::record_ipc_cmd);
+SwayRig::IPC::register_cmd_hook(sub {
+    my ($cmd_str) = @_;
+    LockstepRecorder::record_cmd($cmd_str) if LockstepRecorder::enabled();
+});
+
 SwayRig::X11::install_hooks();
+SwayRig::X11::register_open_window_hook(sub {
+    my ($win, $call_args) = @_;
+    if (LockstepRecorder::enabled() && defined($win) && !$call_args->{dont_map}) {
+        LockstepRecorder::record_open($win);
+    }
+});
+
 SwayRig::Process::register_lifecycle_hooks(
-    before_launch => \&SwayRig::Recorder::stop_wf_recorder,
-    after_launch  => \&SwayRig::Recorder::start_wf_recorder,
-    before_stop   => \&SwayRig::Recorder::stop_wf_recorder,
+    before_launch  => \&SwayRig::Recorder::stop_wf_recorder,
+    after_launch   => \&SwayRig::Recorder::start_wf_recorder,
+    before_stop    => \&SwayRig::Recorder::stop_wf_recorder,
+    config_opts_cb => sub {
+        return (force_pango_font => LockstepRecorder::enabled() ? 1 : 0);
+    },
 );
 SwayRig::Process::install_hooks($tester);
 
@@ -59,6 +80,7 @@ END {
     *i3test::import = sub {
         my ($class, %args) = @_;
         my $pkg = caller;
+        LockstepRecorder::install_hooks();
 
         $sway_autostart = delete($args{i3_autostart}) // 1;
         my $i3_config = delete($args{i3_config}) // '-default';
