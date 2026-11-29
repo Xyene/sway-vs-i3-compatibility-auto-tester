@@ -1,4 +1,4 @@
-# Sway vs. i3 Compatibility Auto-Tester
+# Sway ⇔ i3 compatibility auto-tester
 
 Headless test harness for running upstream [i3](https://github.com/i3/i3) Perl (`prove`) UI tests and custom Sway-vs-i3 behavioral regression tests against Sway (`WLR_BACKENDS=headless`, `WLR_RENDERER=pixman`) and reference `i3` (`Xvfb`), with failure recordings and side-by-side lockstep comparison videos.
 
@@ -31,7 +31,7 @@ docker exec -e JOBS=1 -e RECORD_JOBS=1 -e MAX_RECORD_FAILURES=15 sway-test-rig /
 ./bin/record-extra-lockstep-host.sh 002-squash-reverses-order.t
 ```
 
-## Key Environment Variables
+## Environment variables
 
 - `SWAY_ROOT` — staged Sway install prefix inside the container (default: `/work/artifacts/opt/sway-dev`)
 - `I3_TEST_LIB` — preprocessed upstream i3 Perl test library directory (default: `/rig/build/i3-test-lib`)
